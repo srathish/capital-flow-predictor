@@ -4,9 +4,9 @@ Backtest holdout reference: base +0.044R/trade (8% reach next node); AIR beat CR
 
 | rule | trades | mean | win | total |
 |---|---|---|---|---|
-| base (stop 0.05% behind node, target next node) | 129 | +0.304R | 20% | 39.27R |
-| R1 longs only | 62 | +0.079R | 18% | 4.93R |
-| R2 stop 0.15% behind node | 128 | +0.157R | 29% | 20.12R |
-| R3 half off at pocket midpoint, then breakeven stop | 129 | +0.168R | 28% | 21.65R |
+| base (stop 0.05% behind node, target next node) | 134 | +0.327R | 21% | 43.77R |
+| R1 longs only | 64 | +0.139R | 19% | 8.91R |
+| R2 stop 0.15% behind node | 133 | +0.185R | 30% | 24.57R |
+| R3 half off at pocket midpoint, then breakeven stop | 134 | +0.186R | 28% | 24.88R |
 
-Days logged: 20
+Days logged: 21
