@@ -1,50 +1,23 @@
 {
  "start": "2026-10-02",
- "cash": 0,
+ "cash": 0.009662482516508905,
  "pos": [
   {
    "t": "MU",
    "u": 0.000046493129529533255,
    "px": 1074.89,
    "d0": "2026-10-02",
-   "last": 884.74,
-   "lastRun": "2026-10-30",
+   "last": 731.58,
+   "lastRun": "2026-12-01",
    "why": "revenue 346% YoY, growth 149 pts, gross margin +47 pts vs a year ago, price/sales 13.4"
-  },
-  {
-   "t": "SNDK",
-   "u": 0.000029055401484892358,
-   "px": 1719.99,
-   "d0": "2026-10-02",
-   "last": 1150.89,
-   "lastRun": "2026-10-30",
-   "why": "revenue 372% YoY, growth 121 pts, gross margin +58 pts vs a year ago, price/sales 12.4"
-  },
-  {
-   "t": "SM",
-   "u": 0.0014181328036322362,
-   "px": 35.24,
-   "d0": "2026-10-02",
-   "last": 40.38,
-   "lastRun": "2026-10-30",
-   "why": "revenue 215% YoY, growth 140 pts, gross margin +6 pts vs a year ago, price/sales 1.5"
-  },
-  {
-   "t": "PARR",
-   "u": 0.0005949404761904762,
-   "px": 84,
-   "d0": "2026-10-02",
-   "last": 76.24,
-   "lastRun": "2026-10-30",
-   "why": "revenue 57% YoY, growth 52 pts, gross margin +13 pts vs a year ago, price/sales 0.5"
   },
   {
    "t": "URGN",
    "u": 0.0012071256038647346,
    "px": 41.4,
    "d0": "2026-10-02",
-   "last": 32.72,
-   "lastRun": "2026-10-30",
+   "last": 30.21,
+   "lastRun": "2026-12-01",
    "why": "revenue 199% YoY, growth 48 pts, gross margin +6 pts vs a year ago, price/sales 10.7"
   },
   {
@@ -52,8 +25,8 @@
    "u": 0.0009027276011560695,
    "px": 55.36,
    "d0": "2026-10-02",
-   "last": 52.18,
-   "lastRun": "2026-10-30",
+   "last": 64.98,
+   "lastRun": "2026-12-01",
    "why": "revenue 99% YoY, growth 58 pts, gross margin +5 pts vs a year ago, price/sales 14.8"
   },
   {
@@ -61,8 +34,8 @@
    "u": 0.000673608303005796,
    "px": 74.19,
    "d0": "2026-10-02",
-   "last": 73.57,
-   "lastRun": "2026-10-30",
+   "last": 56.11,
+   "lastRun": "2026-12-01",
    "why": "revenue 48% YoY, growth 47 pts, gross margin +7 pts vs a year ago, price/sales 0.4"
   },
   {
@@ -70,80 +43,35 @@
    "u": 0.00011833163639807735,
    "px": 422.33,
    "d0": "2026-10-02",
-   "last": 444.73,
-   "lastRun": "2026-10-30",
+   "last": 379.86,
+   "lastRun": "2026-12-01",
    "why": "revenue 54% YoY, growth 45 pts, gross margin +6 pts vs a year ago, price/sales 0.8"
-  },
-  {
-   "t": "CVX",
-   "u": 0.0002417872175722096,
-   "px": 206.69,
-   "d0": "2026-10-02",
-   "last": 235.52,
-   "lastRun": "2026-10-30",
-   "why": "revenue 51% YoY, growth 48 pts, gross margin +6 pts vs a year ago, price/sales 2.0"
   },
   {
    "t": "ONTO",
    "u": 0.00015246971962046559,
    "px": 327.77,
    "d0": "2026-10-02",
-   "last": 201.57,
-   "lastRun": "2026-10-30",
+   "last": 197.77,
+   "lastRun": "2026-12-01",
    "why": "revenue 35% YoY, growth 26 pts, gross margin +5 pts vs a year ago, price/sales 14.3"
-  },
-  {
-   "t": "HNGE",
-   "u": 0.0005116719565885124,
-   "px": 97.67,
-   "d0": "2026-10-02",
-   "last": 114.32,
-   "lastRun": "2026-10-30",
-   "why": "revenue 53% YoY, growth 6 pts, gross margin +16 pts vs a year ago"
-  },
-  {
-   "t": "COP",
-   "u": 0.00039428007889546357,
-   "px": 126.75,
-   "d0": "2026-10-02",
-   "last": 154.03,
-   "lastRun": "2026-10-30",
-   "why": "revenue 43% YoY, growth 50 pts, gross margin +3 pts vs a year ago, price/sales 2.7"
   },
   {
    "t": "KLIC",
    "u": 0.0004959313287684827,
    "px": 100.77,
    "d0": "2026-10-02",
-   "last": 74.21,
-   "lastRun": "2026-10-30",
+   "last": 64.3,
+   "lastRun": "2026-12-01",
    "why": "revenue 123% YoY, growth 73 pts, gross margin +1 pts vs a year ago, price/sales 5.5"
-  },
-  {
-   "t": "OUST",
-   "u": 0.0011258166253660736,
-   "px": 44.39,
-   "d0": "2026-10-02",
-   "last": 29.74,
-   "lastRun": "2026-10-30",
-   "why": "revenue 56% YoY, growth 7 pts, gross margin +4 pts vs a year ago, price/sales 14.8"
-  },
-  {
-   "t": "VIR",
-   "u": 0.003970430652696345,
-   "px": 11.3,
-   "d0": "2026-10-30",
-   "last": 11.3,
-   "lastRun": "2026-10-30",
-   "why": "revenue 19583% YoY, growth 19683 pts, gross margin +1 pts vs a year ago, price/sales 6.3"
   },
   {
    "t": "MXL",
    "u": 0.0006649750463238285,
    "px": 67.47,
    "d0": "2026-10-30",
-   "last": 67.47,
-   "lastRun": "2026-10-30",
+   "last": 49.49,
+   "lastRun": "2026-12-01",
    "why": "revenue 72% YoY, growth 17 pts, gross margin +2 pts vs a year ago, price/sales 9.3"
   },
   {
@@ -151,8 +79,8 @@
    "u": 0.0005752034150701117,
    "px": 78,
    "d0": "2026-10-30",
-   "last": 78,
-   "lastRun": "2026-10-30",
+   "last": 60.36,
+   "lastRun": "2026-12-01",
    "why": "revenue 59% YoY, growth 2 pts, gross margin +17 pts vs a year ago"
   },
   {
@@ -160,8 +88,8 @@
    "u": 0.0002906008574096037,
    "px": 154.39,
    "d0": "2026-10-30",
-   "last": 154.39,
-   "lastRun": "2026-10-30",
+   "last": 155.19,
+   "lastRun": "2026-12-01",
    "why": "revenue 25% YoY, growth 13 pts, gross margin +6 pts vs a year ago, price/sales 6.7"
   },
   {
@@ -169,18 +97,90 @@
    "u": 0.0011900760311795414,
    "px": 37.7,
    "d0": "2026-10-30",
-   "last": 37.7,
-   "lastRun": "2026-10-30",
+   "last": 53.61,
+   "lastRun": "2026-12-01",
    "why": "revenue 24% YoY, growth 7 pts, gross margin +5 pts vs a year ago, price/sales 8.2"
   },
   {
-   "t": "APH",
-   "u": 0.000380069991933633,
-   "px": 79.3,
-   "d0": "2026-10-30",
-   "last": 79.3,
-   "lastRun": "2026-10-30",
-   "why": "revenue 65% YoY, growth 10 pts, gross margin +1 pts vs a year ago, price/sales 5.9"
+   "t": "IMAX",
+   "u": 0.0009043468937592152,
+   "px": 46.23,
+   "d0": "2026-12-01",
+   "last": 46.23,
+   "lastRun": "2026-12-01",
+   "why": "revenue 64% YoY, growth 51 pts, gross margin +9 pts vs a year ago, price/sales 5.3"
+  },
+  {
+   "t": "IOVA",
+   "u": 0.005905078657978603,
+   "px": 7.08,
+   "d0": "2026-12-01",
+   "last": 7.08,
+   "lastRun": "2026-12-01",
+   "why": "revenue 80% YoY, growth 14 pts, gross margin +18 pts vs a year ago, price/sales 8.6"
+  },
+  {
+   "t": "DIOD",
+   "u": 0.0004627333358991535,
+   "px": 90.35,
+   "d0": "2026-12-01",
+   "last": 90.35,
+   "lastRun": "2026-12-01",
+   "why": "revenue 36% YoY, growth 14 pts, gross margin +5 pts vs a year ago, price/sales 2.3"
+  },
+  {
+   "t": "XERS",
+   "u": 0.0022405121596188915,
+   "px": 18.66,
+   "d0": "2026-12-01",
+   "last": 18.66,
+   "lastRun": "2026-12-01",
+   "why": "revenue 44% YoY, growth 15 pts, gross margin +3 pts vs a year ago, price/sales 9.3"
+  },
+  {
+   "t": "NUE",
+   "u": 0.00015551819699620025,
+   "px": 268.83,
+   "d0": "2026-12-01",
+   "last": 268.83,
+   "lastRun": "2026-12-01",
+   "why": "revenue 32% YoY, growth 9 pts, gross margin +7 pts vs a year ago, price/sales 1.6"
+  },
+  {
+   "t": "ATI",
+   "u": 0.00021507257008327853,
+   "px": 194.39,
+   "d0": "2026-12-01",
+   "last": 194.39,
+   "lastRun": "2026-12-01",
+   "why": "revenue 26% YoY, growth 16 pts, gross margin +4 pts vs a year ago, price/sales 5.3"
+  },
+  {
+   "t": "ELF",
+   "u": 0.00034874838920994754,
+   "px": 119.88,
+   "d0": "2026-12-01",
+   "last": 119.88,
+   "lastRun": "2026-12-01",
+   "why": "revenue 51% YoY, growth 16 pts, gross margin +2 pts vs a year ago, price/sales 3.7"
+  },
+  {
+   "t": "SDGR",
+   "u": 0.001530305889402947,
+   "px": 27.32,
+   "d0": "2026-12-01",
+   "last": 27.32,
+   "lastRun": "2026-12-01",
+   "why": "revenue 19% YoY, growth 11 pts, gross margin +8 pts vs a year ago, price/sales 6.4"
+  },
+  {
+   "t": "AHR",
+   "u": 0.000718473223895661,
+   "px": 58.19,
+   "d0": "2026-12-01",
+   "last": 58.19,
+   "lastRun": "2026-12-01",
+   "why": "revenue 32% YoY, growth 5 pts, gross margin +5 pts vs a year ago, price/sales 5.4"
   }
  ],
  "trades": [
@@ -399,6 +399,150 @@
    "t": "APH",
    "d": "2026-10-30",
    "px": 79.3
+  },
+  {
+   "side": "sell",
+   "t": "SNDK",
+   "d": "2026-12-01",
+   "px": 1150.89,
+   "entry": 1719.99,
+   "d0": "2026-10-02",
+   "r": -0.3308740167093994,
+   "why": "data (price quarantine)"
+  },
+  {
+   "side": "sell",
+   "t": "SM",
+   "d": "2026-12-01",
+   "px": 30.7,
+   "entry": 35.24,
+   "d0": "2026-10-02",
+   "r": -0.12883087400681048,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "PARR",
+   "d": "2026-12-01",
+   "px": 63.87,
+   "entry": 84,
+   "d0": "2026-10-02",
+   "r": -0.23964285714285716,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "CVX",
+   "d": "2026-12-01",
+   "px": 213.61,
+   "entry": 206.69,
+   "d0": "2026-10-02",
+   "r": 0.03348009095747262,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "HNGE",
+   "d": "2026-12-01",
+   "px": 108.39,
+   "entry": 97.67,
+   "d0": "2026-10-02",
+   "r": 0.1097573461656598,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "COP",
+   "d": "2026-12-01",
+   "px": 140,
+   "entry": 126.75,
+   "d0": "2026-10-02",
+   "r": 0.10453648915187386,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "OUST",
+   "d": "2026-12-01",
+   "px": 33.04,
+   "entry": 44.39,
+   "d0": "2026-10-02",
+   "r": -0.25568821806713227,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "VIR",
+   "d": "2026-12-01",
+   "px": 10.07,
+   "entry": 11.3,
+   "d0": "2026-10-30",
+   "r": -0.10884955752212389,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "sell",
+   "t": "APH",
+   "d": "2026-12-01",
+   "px": 83.81,
+   "entry": 79.3,
+   "d0": "2026-10-30",
+   "r": 0.05687263556116018,
+   "why": "dropped out of the top 60"
+  },
+  {
+   "side": "buy",
+   "t": "IMAX",
+   "d": "2026-12-01",
+   "px": 46.23
+  },
+  {
+   "side": "buy",
+   "t": "IOVA",
+   "d": "2026-12-01",
+   "px": 7.08
+  },
+  {
+   "side": "buy",
+   "t": "DIOD",
+   "d": "2026-12-01",
+   "px": 90.35
+  },
+  {
+   "side": "buy",
+   "t": "XERS",
+   "d": "2026-12-01",
+   "px": 18.66
+  },
+  {
+   "side": "buy",
+   "t": "NUE",
+   "d": "2026-12-01",
+   "px": 268.83
+  },
+  {
+   "side": "buy",
+   "t": "ATI",
+   "d": "2026-12-01",
+   "px": 194.39
+  },
+  {
+   "side": "buy",
+   "t": "ELF",
+   "d": "2026-12-01",
+   "px": 119.88
+  },
+  {
+   "side": "buy",
+   "t": "SDGR",
+   "d": "2026-12-01",
+   "px": 27.32
+  },
+  {
+   "side": "buy",
+   "t": "AHR",
+   "d": "2026-12-01",
+   "px": 58.19
   }
  ],
  "marks": [
@@ -411,6 +555,11 @@
    "d": "2026-10-30",
    "eq": 0.8976389125245178,
    "spy": 0.981913621953121
+  },
+  {
+   "d": "2026-12-01",
+   "eq": 0.8363891967621079,
+   "spy": 0.9602541447949691
   }
  ],
  "spy0": 769.64
