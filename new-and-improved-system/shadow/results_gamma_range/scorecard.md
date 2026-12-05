@@ -1,15 +1,17 @@
 # Range forecast scorecard (gamma-regime model, live since 2026-10-09)
 
-Updated 2026-12-04T02:30Z · 38 graded symbol-days. Error = |ln(actual ÷ forecast)|; lower is better. "Naive" = the 20-day average range.
+Updated 2026-12-05T02:31Z · 40 graded symbol-days. Error = |ln(actual ÷ forecast)|; lower is better. "Naive" = the 20-day average range.
 
 | | graded | inside the ~68% band | model error | naive error | model better on |
 |---|---|---|---|---|---|
-| all | 38 | 55% | 0.464 | 0.548 | 63% of days |
-| SPY | 19 | 58% | 0.481 | 0.581 | 68% of days |
-| QQQ | 19 | 53% | 0.447 | 0.515 | 58% of days |
+| all | 40 | 57% | 0.450 | 0.536 | 63% of days |
+| SPY | 20 | 60% | 0.470 | 0.563 | 65% of days |
+| QQQ | 20 | 55% | 0.430 | 0.509 | 60% of days |
 
 | session | symbol | forecast | band | actual | in band | gamma B (pct) |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | QQQ | 1.58% | 1.06%–2.37% | **1.77%** | yes | -0.271 (32th) |
+| 2026-12-04 | SPY | 1.10% | 0.74%–1.64% | **1.43%** | yes | -0.385 (23th) |
 | 2026-12-03 | QQQ | 1.46% | 0.98%–2.19% | **1.81%** | yes | -0.216 (38th) |
 | 2026-12-03 | SPY | 0.95% | 0.63%–1.42% | **1.05%** | yes | -0.092 (54th) |
 | 2026-12-02 | QQQ | 1.59% | 1.06%–2.38% | **1.13%** | yes | -0.179 (41th) |
