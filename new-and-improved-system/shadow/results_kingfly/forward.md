@@ -4,12 +4,15 @@ Backtest: Mar–May +104% per fly vs control +143 pts (p 0.02), but Dec–Feb �
 
 | sample | flies | mean per fly | win | king minus control |
 |---|---|---|---|---|
-| all signals | 7 | +75% | 43% | +110% |
-| long-gamma days (registered filter) | 0 | — | — | — |
-| short-gamma days | 7 | +75% | 43% | +110% |
+| all signals | 10 | +22% | 30% | +73% |
+| long-gamma days (registered filter) | 1 | -100% | 0% | +0% |
+| short-gamma days | 9 | +36% | 33% | +81% |
 
 | date | ticker | time | king | spot | close | gamma bal | king fly | control |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-23 | QQQ | 12:13 | 673 | 672.55 | 677.23 | -0.999 | -100% | -100% |
+| 2026-12-22 | QQQ | 12:32 | 664 | 663.995 | 669.23 | 0.518 | -100% | -100% |
+| 2026-12-16 | QQQ | 12:45 | 635 | 634.645 | 638.85 | -1 | -100% | -60% |
 | 2026-11-25 | QQQ | 11:32 | 610 | 610.46 | 633.95 | -0.978 | -100% | -100% |
 | 2026-11-23 | QQQ | 11:48 | 650 | 649.89 | 650.87 | -1 | +391% | +263% |
 | 2026-11-18 | SPY | 14:08 | 730 | 730.29 | 730.325 | -1 | +210% | -100% |
