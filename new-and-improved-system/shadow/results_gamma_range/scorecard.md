@@ -1,6 +1,6 @@
 # Range forecast scorecard (gamma-regime model, live since 2026-10-09)
 
-Updated 2027-01-01T02:30Z · 44 graded symbol-days. Error = |ln(actual ÷ forecast)|; lower is better. "Naive" = the 20-day average range.
+Updated 2027-01-02T02:30Z · 44 graded symbol-days. Error = |ln(actual ÷ forecast)|; lower is better. "Naive" = the 20-day average range.
 
 | | graded | inside the ~68% band | model error | naive error | model better on |
 |---|---|---|---|---|---|
