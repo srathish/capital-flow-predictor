@@ -1,0 +1,819 @@
+{
+ "asOf": "2026-12-31",
+ "rows": [
+  {
+   "t": "ETON",
+   "E": "E0",
+   "why": "bottleneck: revenue +158% YoY, growth +59 pts, gross margin 76% vs 35% a year ago",
+   "also": [],
+   "r3": 0.07434944237918217,
+   "c": 63.58
+  },
+  {
+   "t": "AGIO",
+   "E": "E0",
+   "why": "bottleneck: revenue +330% YoY, growth +71 pts, gross margin 95% vs 87% a year ago",
+   "also": [],
+   "r3": -0.058805418719211744,
+   "c": 30.57
+  },
+  {
+   "t": "IMAX",
+   "E": "E0",
+   "why": "bottleneck: revenue +64% YoY, growth +51 pts, gross margin 72% vs 63% a year ago",
+   "also": [],
+   "r3": -0.08111195734958121,
+   "c": 48.26
+  },
+  {
+   "t": "CENX",
+   "E": "E0",
+   "why": "bottleneck: revenue +52% YoY, growth +32 pts, gross margin 32% vs 12% a year ago",
+   "also": [],
+   "r3": -0.28444907528002084,
+   "c": 27.47
+  },
+  {
+   "t": "URGN",
+   "E": "E0",
+   "why": "bottleneck: revenue +224% YoY, growth +25 pts, gross margin 92% vs 88% a year ago",
+   "also": [
+    "E8"
+   ],
+   "r3": -0.31023427866831066,
+   "c": 27.97
+  },
+  {
+   "t": "KMT",
+   "E": "E0",
+   "why": "bottleneck: revenue +54% YoY, growth +12 pts, gross margin 67% vs 31% a year ago",
+   "also": [],
+   "r3": -0.23618566466687718,
+   "c": 24.19
+  },
+  {
+   "t": "HTFL",
+   "E": "E0",
+   "why": "bottleneck: revenue +57% YoY, growth +10 pts, gross margin 84% vs 77% a year ago",
+   "also": [],
+   "r3": -0.11776732774483745,
+   "c": 43.15
+  },
+  {
+   "t": "MPC",
+   "E": "E0",
+   "why": "bottleneck: revenue +61% YoY, growth +7 pts, gross margin 22% vs 10% a year ago",
+   "also": [],
+   "r3": -0.03659280341532822,
+   "c": 379.12
+  },
+  {
+   "t": "ICHR",
+   "E": "E0",
+   "why": "bottleneck: revenue +37% YoY, growth +15 pts, gross margin 16% vs 5% a year ago",
+   "also": [
+    "E8"
+   ],
+   "r3": -0.5323180449796352,
+   "c": 26.41
+  },
+  {
+   "t": "GKOS",
+   "E": "E0",
+   "why": "bottleneck: revenue +58% YoY, growth +8 pts, gross margin 85% vs 78% a year ago",
+   "also": [
+    "E8"
+   ],
+   "r3": 0.6742048170619601,
+   "c": 273.18
+  },
+  {
+   "t": "AEIS",
+   "E": "E0",
+   "why": "bottleneck: revenue +50% YoY, growth +20 pts, gross margin 42% vs 38% a year ago",
+   "also": [],
+   "r3": -0.2267852001151741,
+   "c": 214.83
+  },
+  {
+   "t": "WTTR",
+   "E": "E0",
+   "why": "bottleneck: revenue +28% YoY, growth +19 pts, gross margin 20% vs 14% a year ago",
+   "also": [],
+   "r3": -0.1847229156265603,
+   "c": 16.33
+  },
+  {
+   "t": "DIOD",
+   "E": "E0",
+   "why": "bottleneck: revenue +36% YoY, growth +14 pts, gross margin 36% vs 31% a year ago",
+   "also": [],
+   "r3": -0.19253256744281466,
+   "c": 78.72
+  },
+  {
+   "t": "XERS",
+   "E": "E0",
+   "why": "bottleneck: revenue +44% YoY, growth +15 pts, gross margin 88% vs 85% a year ago",
+   "also": [
+    "E7"
+   ],
+   "r3": 1.302197802197802,
+   "c": 20.95
+  },
+  {
+   "t": "DK",
+   "E": "E0",
+   "why": "bottleneck: revenue +52% YoY, growth +4 pts, gross margin 36% vs 14% a year ago",
+   "also": [],
+   "r3": -0.22033898305084754,
+   "c": 57.96
+  },
+  {
+   "t": "NUE",
+   "E": "E0",
+   "why": "bottleneck: revenue +32% YoY, growth +9 pts, gross margin 21% vs 14% a year ago",
+   "also": [],
+   "r3": 0.17206417112299488,
+   "c": 273.97
+  },
+  {
+   "t": "ARXS",
+   "E": "E0",
+   "why": "bottleneck: revenue +36% YoY, growth +11 pts, gross margin 54% vs 49% a year ago",
+   "also": [],
+   "r3": 0.13383838383838387,
+   "c": 53.88
+  },
+  {
+   "t": "SANM",
+   "E": "E0",
+   "why": "bottleneck: revenue +84% YoY, growth +14 pts, gross margin 11% vs 9% a year ago",
+   "also": [],
+   "r3": -0.25067579744098045,
+   "c": 166.32
+  },
+  {
+   "t": "ENTG",
+   "E": "E0",
+   "why": "bottleneck: revenue +25% YoY, growth +13 pts, gross margin 50% vs 44% a year ago",
+   "also": [],
+   "r3": -0.07422160260240329,
+   "c": 139.45
+  },
+  {
+   "t": "NRG",
+   "E": "E0",
+   "why": "bottleneck: revenue +25% YoY, growth +15 pts, gross margin 23% vs 17% a year ago",
+   "also": [],
+   "r3": 0.07924256457754453,
+   "c": 104.87
+  },
+  {
+   "t": "VOYG",
+   "E": "E3",
+   "why": "backlog: order backlog (RPO) +589% YoY and accelerating; revenue +124%",
+   "also": [],
+   "r3": -0.32089314194577356,
+   "c": 21.29
+  },
+  {
+   "t": "CECO",
+   "E": "E3",
+   "why": "backlog: deferred revenue +262% YoY and accelerating; revenue +105%",
+   "also": [],
+   "r3": -0.1338527897592876,
+   "c": 62.25
+  },
+  {
+   "t": "KRMN",
+   "E": "E3",
+   "why": "backlog: order backlog (RPO) +180% YoY and accelerating; revenue +66%",
+   "also": [],
+   "r3": -0.017932193891846526,
+   "c": 35.05
+  },
+  {
+   "t": "IESC",
+   "E": "E3",
+   "why": "backlog: deferred revenue +179% YoY and accelerating; revenue +55%",
+   "also": [],
+   "r3": -0.4767659150367509,
+   "c": 168
+  },
+  {
+   "t": "VECO",
+   "E": "E3",
+   "why": "backlog: deferred revenue +132% YoY and accelerating; revenue +26%",
+   "also": [],
+   "r3": -0.32675314908817443,
+   "c": 35.81
+  },
+  {
+   "t": "BWXT",
+   "E": "E3",
+   "why": "backlog: deferred revenue +103% YoY and accelerating; revenue +10%",
+   "also": [],
+   "r3": 0.024190547078526192,
+   "c": 137.6
+  },
+  {
+   "t": "PWR",
+   "E": "E3",
+   "why": "backlog: order backlog (RPO) +99% YoY and accelerating; revenue +57%",
+   "also": [],
+   "r3": 0.024553224553224506,
+   "c": 659.3
+  },
+  {
+   "t": "HEI",
+   "E": "E3",
+   "why": "backlog: deferred revenue +86% YoY and accelerating; revenue +21%",
+   "also": [],
+   "r3": 0.10183099970625675,
+   "c": 337.59
+  },
+  {
+   "t": "OMC",
+   "E": "E3",
+   "why": "backlog: deferred revenue +81% YoY and accelerating; revenue +59%",
+   "also": [
+    "E9"
+   ],
+   "r3": 0.20240963855421668,
+   "c": 89.82
+  },
+  {
+   "t": "PCTY",
+   "E": "E3",
+   "why": "backlog: order backlog (RPO) +79% YoY and accelerating; revenue +12%",
+   "also": [],
+   "r3": 0.24877216916780354,
+   "c": 183.07
+  },
+  {
+   "t": "SLGL",
+   "E": "E7",
+   "why": "relative strength: 52-week high, 6-month +262%",
+   "also": [
+    "E1"
+   ],
+   "r3": 2.670684931506849,
+   "c": 267.96
+  },
+  {
+   "t": "ONC",
+   "E": "E7",
+   "why": "relative strength: 52-week high, 6-month +57%",
+   "also": [],
+   "r3": 0.2511887194622069,
+   "c": 457.86
+  },
+  {
+   "t": "LFTO",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Computer Processing & Data Preparation\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +114%",
+   "also": [],
+   "r3": 1.1379310344827585,
+   "c": 33.48
+  },
+  {
+   "t": "VRDN",
+   "E": "E1",
+   "why": "theme spread: industry \"Pharmaceutical Preparations\" is lit (9 bottleneck leaders); 3-month momentum +105%",
+   "also": [],
+   "r3": 1.0531858873091102,
+   "c": 38.99
+  },
+  {
+   "t": "GDYN",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Prepackaged Software\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +99%",
+   "also": [],
+   "r3": 0.9885786802030456,
+   "c": 15.67
+  },
+  {
+   "t": "SLN",
+   "E": "E1",
+   "why": "theme spread: industry \"Pharmaceutical Preparations\" is lit (9 bottleneck leaders); 3-month momentum +86%",
+   "also": [],
+   "r3": 0.8590102707749765,
+   "c": 19.91
+  },
+  {
+   "t": "BRZE",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Prepackaged Software\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +82%",
+   "also": [],
+   "r3": 0.8222222222222224,
+   "c": 46.74
+  },
+  {
+   "t": "PRCT",
+   "E": "E1",
+   "why": "theme spread: industry \"Surgical & Medical Instruments & Apparatus\" is lit (3 bottleneck leaders); 3-month momentum +77%",
+   "also": [],
+   "r3": 0.7702702702702702,
+   "c": 30.13
+  },
+  {
+   "t": "REPL",
+   "E": "E1",
+   "why": "theme spread: industry \"Biological Products, (No Diagnostic Substances)\" is lit (9 bottleneck leaders); 3-month momentum +76%",
+   "also": [],
+   "r3": 0.7635951661631422,
+   "c": 23.35
+  },
+  {
+   "t": "RDWR",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Business Services, NEC\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +73%",
+   "also": [],
+   "r3": 0.7314077025232402,
+   "c": 52.15
+  },
+  {
+   "t": "AXGN",
+   "E": "E1",
+   "why": "theme spread: industry \"Electromedical & Electrotherapeutic Apparatus\" is lit (3 bottleneck leaders); 3-month momentum +69%",
+   "also": [],
+   "r3": 0.68687374749499,
+   "c": 67.34
+  },
+  {
+   "t": "ALKS",
+   "E": "E1",
+   "why": "theme spread: industry \"Pharmaceutical Preparations\" is lit (9 bottleneck leaders); 3-month momentum +60%",
+   "also": [],
+   "r3": 0.6040947212629502,
+   "c": 65.03
+  },
+  {
+   "t": "ADT",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Detective, Guard & Armored Car Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +60%",
+   "also": [],
+   "r3": 0.6019261637239164,
+   "c": 9.98
+  },
+  {
+   "t": "GEN",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Prepackaged Software\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +60%",
+   "also": [],
+   "r3": 0.5999074930619797,
+   "c": 34.59
+  },
+  {
+   "t": "CHTR",
+   "E": "E1",
+   "why": "theme spread: industry \"Cable & Other Pay Television Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +60%",
+   "also": [],
+   "r3": 0.5952231301068509,
+   "c": 177.66
+  },
+  {
+   "t": "APPN",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Prepackaged Software\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +54%",
+   "also": [],
+   "r3": 0.5390521577971934,
+   "c": 58.13
+  },
+  {
+   "t": "ENOV",
+   "E": "E1",
+   "why": "theme spread: industry \"Orthopedic, Prosthetic & Surgical Appliances & Supplies\" is lit (3 bottleneck leaders); 3-month momentum +48%",
+   "also": [],
+   "r3": 0.48365650969529095,
+   "c": 26.78
+  },
+  {
+   "t": "RHLD",
+   "E": "E1",
+   "why": "theme spread: industry \"Finance Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +45%",
+   "also": [],
+   "r3": 0.45381355932203404,
+   "c": 171.55
+  },
+  {
+   "t": "SG",
+   "E": "E1",
+   "why": "theme spread: concept \"data center\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +45%",
+   "also": [],
+   "r3": 0.4532130777903045,
+   "c": 12.89
+  },
+  {
+   "t": "MBGL",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Business Services, NEC\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +40%",
+   "also": [
+    "E10"
+   ],
+   "r3": 0.4042913608131,
+   "c": 24.87
+  },
+  {
+   "t": "WD",
+   "E": "E1",
+   "why": "theme spread: industry \"Finance Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +39%",
+   "also": [],
+   "r3": 0.39009556907037357,
+   "c": 48
+  },
+  {
+   "t": "TLN",
+   "E": "E1",
+   "why": "theme spread: industry \"Electric Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +38%",
+   "also": [],
+   "r3": 0.38395855319965455,
+   "c": 432.75
+  },
+  {
+   "t": "VNT",
+   "E": "E1",
+   "why": "theme spread: industry \"Totalizing Fluid Meters & Counting Devices\" is lit (2 bottleneck leaders); 3-month momentum +37%",
+   "also": [],
+   "r3": 0.3679394130640581,
+   "c": 43.35
+  },
+  {
+   "t": "BIIB",
+   "E": "E1",
+   "why": "theme spread: concept \"artificial intelligence\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +36%",
+   "also": [],
+   "r3": 0.35845076743559834,
+   "c": 302.69
+  },
+  {
+   "t": "MIR",
+   "E": "E1",
+   "why": "theme spread: industry \"Measuring & Controlling Devices, NEC\" is lit (2 bottleneck leaders); 3-month momentum +36%",
+   "also": [],
+   "r3": 0.356794425087108,
+   "c": 19.47
+  },
+  {
+   "t": "REGN",
+   "E": "E1",
+   "why": "theme spread: concept \"cloud computing\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +35%",
+   "also": [],
+   "r3": 0.3540427552191172,
+   "c": 1026.73
+  },
+  {
+   "t": "BBNX",
+   "E": "E1",
+   "why": "theme spread: industry \"Surgical & Medical Instruments & Apparatus\" is lit (3 bottleneck leaders); 3-month momentum +35%",
+   "also": [],
+   "r3": 0.3534711181770005,
+   "c": 25.54
+  },
+  {
+   "t": "CCI",
+   "E": "E1",
+   "why": "theme spread: industry \"Real Estate Investment Trusts\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +34%",
+   "also": [],
+   "r3": 0.3437689050211734,
+   "c": 88.85
+  },
+  {
+   "t": "GPGI",
+   "E": "E1",
+   "why": "theme spread: industry \"Finance Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +33%",
+   "also": [],
+   "r3": 0.3302904564315352,
+   "c": 16.03
+  },
+  {
+   "t": "ACN",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Business Services, NEC\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +32%",
+   "also": [],
+   "r3": 0.3192041034890931,
+   "c": 234.04
+  },
+  {
+   "t": "SARO",
+   "E": "E1",
+   "why": "theme spread: industry \"Aircraft Engines & Engine Parts\" is lit (3 bottleneck leaders); 3-month momentum +31%",
+   "also": [],
+   "r3": 0.30751062824751996,
+   "c": 27.68
+  },
+  {
+   "t": "BEP",
+   "E": "E1",
+   "why": "theme spread: industry \"Electric Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +30%",
+   "also": [],
+   "r3": 0.2983814215341307,
+   "c": 36.9
+  },
+  {
+   "t": "AMTM",
+   "E": "E1",
+   "why": "theme spread: industry \"Services-Business Services, NEC\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +30%",
+   "also": [],
+   "r3": 0.29529475392103843,
+   "c": 23.95
+  },
+  {
+   "t": "CART",
+   "E": "E1",
+   "why": "theme spread: concept \"data center\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +29%",
+   "also": [],
+   "r3": 0.2939471243042673,
+   "c": 55.795
+  },
+  {
+   "t": "CAR",
+   "E": "E1",
+   "why": "theme spread: concept \"cloud computing\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +29%",
+   "also": [],
+   "r3": 0.29061439879381834,
+   "c": 136.96
+  },
+  {
+   "t": "HAE",
+   "E": "E1",
+   "why": "theme spread: industry \"Surgical & Medical Instruments & Apparatus\" is lit (3 bottleneck leaders); 3-month momentum +29%",
+   "also": [],
+   "r3": 0.2899300565296541,
+   "c": 134.63
+  },
+  {
+   "t": "MSI",
+   "E": "E1",
+   "why": "theme spread: industry \"Radio & Tv Broadcasting & Communications Equipment\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +26%",
+   "also": [],
+   "r3": 0.26239314331629604,
+   "c": 565.59
+  },
+  {
+   "t": "RCI",
+   "E": "E1",
+   "why": "theme spread: industry \"Cable & Other Pay Television Services\" is linked to a lit industry (1 bottleneck leaders); 3-month momentum +26%",
+   "also": [],
+   "r3": 0.2620442708333335,
+   "c": 38.77
+  },
+  {
+   "t": "ROP",
+   "E": "E1",
+   "why": "theme spread: industry \"Industrial Instruments For Measurement, Display, and Control\" is lit (2 bottleneck leaders); 3-month momentum +25%",
+   "also": [],
+   "r3": 0.2475799111944621,
+   "c": 452.36
+  },
+  {
+   "t": "UPS",
+   "E": "E1",
+   "why": "theme spread: concept \"data center\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +24%",
+   "also": [],
+   "r3": 0.23900054318305264,
+   "c": 114.05
+  },
+  {
+   "t": "DOCU",
+   "E": "E1",
+   "why": "theme spread: concept \"refining\" is lit (≥2 bottleneck leaders mention it); 3-month momentum +23%",
+   "also": [],
+   "r3": 0.23365183636906517,
+   "c": 82.63
+  },
+  {
+   "t": "VSNT",
+   "E": "E10",
+   "why": "spin-off: trading 12 months, 3-month momentum +34%",
+   "also": [],
+   "r3": 0.33852140077821025,
+   "c": 41.28
+  },
+  {
+   "t": "FDXF",
+   "E": "E10",
+   "why": "spin-off: trading 7 months, 3-month momentum +8%",
+   "also": [],
+   "r3": 0.08213608023854713,
+   "c": 119.76
+  },
+  {
+   "t": "HNI",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +133%",
+   "also": [],
+   "r3": 0.05499679007061853,
+   "c": 49.3
+  },
+  {
+   "t": "DNOW",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +111%",
+   "also": [],
+   "r3": -0.15052356020942403,
+   "c": 12.98
+  },
+  {
+   "t": "LGN",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +85%",
+   "also": [],
+   "r3": -0.2874008128507839,
+   "c": 36.82
+  },
+  {
+   "t": "CVI",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +69%",
+   "also": [],
+   "r3": -0.5277777777777777,
+   "c": 25.67
+  },
+  {
+   "t": "CLMT",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 3 loss quarters of the prior 4; revenue +56%",
+   "also": [],
+   "r3": -0.45979151154132536,
+   "c": 29.02
+  },
+  {
+   "t": "NAVN",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 4 loss quarters of the prior 4; revenue +40%",
+   "also": [],
+   "r3": 0.660056657223796,
+   "c": 32.23
+  },
+  {
+   "t": "LIF",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +40%",
+   "also": [],
+   "r3": -0.0347394540942928,
+   "c": 38.9
+  },
+  {
+   "t": "XMTR",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 4 loss quarters of the prior 4; revenue +40%",
+   "also": [],
+   "r3": 0.1001151300009595,
+   "c": 114.665
+  },
+  {
+   "t": "COHU",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 3 loss quarters of the prior 4; revenue +37%",
+   "also": [],
+   "r3": -0.4373199939366379,
+   "c": 37.12
+  },
+  {
+   "t": "OMDA",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +34%",
+   "also": [],
+   "r3": -0.4434692823954569,
+   "c": 10.78
+  },
+  {
+   "t": "CHYM",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 2 loss quarters of the prior 4; revenue +32%",
+   "also": [],
+   "r3": 0.2229275578790142,
+   "c": 32.75
+  },
+  {
+   "t": "RXO",
+   "E": "E8",
+   "why": "profitability turn: first operating profit after 3 loss quarters of the prior 4; revenue +32%",
+   "also": [],
+   "r3": 0.40636704119850187,
+   "c": 30.04
+  },
+  {
+   "t": "MKL",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.08512203741360636,
+   "c": 1873.04
+  },
+  {
+   "t": "USFD",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.14862131374427756,
+   "c": 107.89
+  },
+  {
+   "t": "CDW",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.3764264153721564,
+   "c": 186.96
+  },
+  {
+   "t": "AMRZ",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.18291700241740538,
+   "c": 44.04
+  },
+  {
+   "t": "BRO",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.18034644649506215,
+   "c": 72.91
+  },
+  {
+   "t": "STE",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.17316327505493456,
+   "c": 245.59
+  },
+  {
+   "t": "THC",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.19872425877072097,
+   "c": 304.44
+  },
+  {
+   "t": "ULTA",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.08519145295966357,
+   "c": 583.54
+  },
+  {
+   "t": "EIX",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.19114088963335196,
+   "c": 64
+  },
+  {
+   "t": "VMRK",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.09822170516868867,
+   "c": 66.08
+  },
+  {
+   "t": "CHD",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.14015513760493037,
+   "c": 107.3
+  },
+  {
+   "t": "RPRX",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.14718985606579849,
+   "c": 66.95
+  },
+  {
+   "t": "VRSK",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.26790592706972327,
+   "c": 213.49
+  },
+  {
+   "t": "DLTR",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.2931064725486756,
+   "c": 147.44
+  },
+  {
+   "t": "DRI",
+   "E": "E9",
+   "why": "index candidate: market cap crossed $22.7B (S&P 500 bar) with 4 profitable quarters",
+   "also": [],
+   "r3": 0.24000810495922198,
+   "c": 244.79
+  }
+ ]
+}
